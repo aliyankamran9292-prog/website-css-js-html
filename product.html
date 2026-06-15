@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Product Details - TechNova</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">TechNova</div>
+  <a href="shop.html">← Back to Shop</a>
+
+  <div class="cart">
+    🛒 <span id="cart-count">0</span>
+  </div>
+</header>
+
+<section class="product-container">
+
+  <div class="product-image">
+    <img src="https://via.placeholder.com/400" id="main-img">
+  </div>
+
+  <div class="product-info">
+    <h1>iPhone 16 Pro Max</h1>
+    <p class="price">Rs. 499,999</p>
+
+    <p class="desc">
+      Latest Apple flagship with A18 chip, amazing camera system and premium design.
+    </p>
+
+    <label>Quantity:</label>
+    <input type="number" id="qty" value="1" min="1">
+
+    <button onclick="addToCartDetail('iPhone 16 Pro Max',499999)">Add to Cart</button>
+    <button class="buy">Buy Now</button>
+
+  </div>
+
+</section>
+
+<script src="app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Checkout - TechNova Pakistan</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">TechNova Checkout</div>
+  <a href="cart.html">← Back to Cart</a>
+
+  <div class="cart">
+    🛒 <span id="cart-count">0</span>
+  </div>
+</header>
+
+<h1 class="page-title">Checkout</h1>
+
+<div class="checkout-container">
+
+  <!-- SHIPPING FORM -->
+  <div class="form-box">
+    <h2>Shipping Details</h2>
+
+    <input type="text" placeholder="Full Name" id="name">
+    <input type="text" placeholder="Phone Number" id="phone">
+    <input type="text" placeholder="Address" id="address">
+
+    <select id="city">
+      <option>Karachi</option>
+      <option>Lahore</option>
+      <option>Islamabad</option>
+      <option>Rawalpindi</option>
+      <option>Faisalabad</option>
+      <option>Multan</option>
+      <option>Peshawar</option>
+      <option>Quetta</option>
+    </select>
+
+  </div>
+
+  <!-- PAYMENT -->
+  <div class="form-box">
+    <h2>Payment Method</h2>
+
+    <label><input type="radio" name="payment" checked> Cash on Delivery (COD)</label><br>
+    <label><input type="radio" name="payment"> Easypaisa</label><br>
+    <label><input type="radio" name="payment"> JazzCash</label><br>
+    <label><input type="radio" name="payment"> Bank Transfer</label>
+
+    <h3 id="order-total"></h3>
+
+    <button onclick="placeOrder()">Place Order</button>
+  </div>
+
+</div>
+
+<script src="app.js"></script>
+<script>showTotal();</script>
+
+</body>
+</html>

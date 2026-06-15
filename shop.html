@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>TechNova Shop</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">TechNova</div>
+  <a href="index.html">Home</a>
+  <a href="shop.html">Shop</a>
+
+  <div class="cart">
+    🛒 <span id="cart-count">0</span>
+  </div>
+</header>
+
+<h1 class="page-title">Shop Electronics</h1>
+
+<section class="products">
+
+  <div class="card">
+    <h3>iPhone 16 Pro Max</h3>
+    <p>Rs. 499,999</p>
+    <button onclick="addToCart('iPhone 16 Pro Max',499999)">Add</button>
+  </div>
+
+  <div class="card">
+    <h3>Samsung S25 Ultra</h3>
+    <p>Rs. 449,999</p>
+    <button onclick="addToCart('Samsung S25 Ultra',449999)">Add</button>
+  </div>
+
+  <div class="card">
+    <h3>MacBook Pro M3</h3>
+    <p>Rs. 699,999</p>
+    <button onclick="addToCart('MacBook Pro M3',699999)">Add</button>
+  </div>
+
+</section>
+
+<script src="app.js"></script>
+</body>
+</html>
